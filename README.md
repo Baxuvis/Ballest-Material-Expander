@@ -1,7 +1,7 @@
 Ballest Material Expansion
 ==========================
 
-image.webp
+Ballest-Material-Expander/image.webp
 
 UE4SS 4.0.0 (for Unreal Engine 5.8) plus the MatExpander mod, preinstalled and
 enabled. You do NOT need to install UE4SS separately - it is included.
