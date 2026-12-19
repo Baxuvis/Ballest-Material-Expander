@@ -36,6 +36,8 @@ What's inside
 
 Install (fresh - you do NOT already have UE4SS)
 -----------------------------------------------
+Zip Archive with all files located above.
+
 1. Fully close the game.
 2. Find the game folder:
       Steam -> right-click "Ballest of Them All" -> Manage -> Browse local files
