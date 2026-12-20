@@ -36,7 +36,9 @@ What's inside
 
 Install (fresh - you do NOT already have UE4SS)
 -----------------------------------------------
-Zip Archive with all files located above.
+## Download Below
+[📥 Download Ballest Material Expander](https://github.com/Baxuvis/Ballest-Material-Expander/releases)
+
 
 1. Fully close the game.
 2. Find the game folder:
